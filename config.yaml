@@ -1,0 +1,55 @@
+# Project Configuration
+project:
+  name: "EMIPredict AI"
+  version: "1.0.0"
+  author: "Your Name"
+
+# Data paths
+paths:
+  raw_data: "data/raw/EMI_dataset.csv"
+  processed_data: "data/processed/"
+  models: "models/"
+  logs: "logs/"
+
+# Data split
+data_split:
+  train_size: 0.70
+  val_size: 0.15
+  test_size: 0.15
+  random_state: 42
+
+# Target columns
+targets:
+  classification: "emi_eligibility"
+  regression: "max_monthly_emi"
+
+# Feature columns
+features:
+  numerical:
+    - age
+    - monthly_salary
+    - years_of_employment
+    - monthly_rent
+    - family_size
+    - dependents
+    - school_fees
+    - college_fees
+    - travel_expenses
+    - groceries_utilities
+    - other_monthly_expenses
+    - current_emi_amount
+    - credit_score
+    - bank_balance
+    - emergency_fund
+    - requested_amount
+    - requested_tenure
+  
+  categorical:
+    - gender
+    - marital_status
+    - education
+    - employment_type
+    - company_type
+    - house_type
+    - existing_loans
+    - emi_scenario
